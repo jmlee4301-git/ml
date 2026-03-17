@@ -1,0 +1,27 @@
+# 가상환경
+.venv/
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+
+# pytest 캐시
+.pytest_cache/
+
+# 학습된 모델 가중치 (별도 관리: S3, Google Drive 등)
+*.pth
+*.pt
+
+# 추론 입출력 (런타임 생성 파일)
+inference_sources/
+inference_results/
+
+# 테스트 레퍼런스 이미지 (코드에서 미사용, 42MB)
+tests/01_MRC-5/*.png
+
+# 학습 데이터셋 (대용량, 별도 관리)
+data/
+
+# macOS
+.DS_Store
